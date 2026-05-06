@@ -1,0 +1,3 @@
+/sps/nemo/scratch/spratt/FalaiseSkeletonModules/build-update/CMakeFiles/rebuild_cache.dir
+/sps/nemo/scratch/spratt/FalaiseSkeletonModules/build-update/CMakeFiles/edit_cache.dir
+/sps/nemo/scratch/spratt/FalaiseSkeletonModules/build-update/CMakeFiles/FalaiseSkeletonModules.dir

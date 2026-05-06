@@ -1,0 +1,3 @@
+/sps/nemo/scratch/spratt/FalaiseSkeletonModules/build-find-initial-vertex/CMakeFiles/FalaiseSkeletonModules.dir
+/sps/nemo/scratch/spratt/FalaiseSkeletonModules/build-find-initial-vertex/CMakeFiles/edit_cache.dir
+/sps/nemo/scratch/spratt/FalaiseSkeletonModules/build-find-initial-vertex/CMakeFiles/rebuild_cache.dir

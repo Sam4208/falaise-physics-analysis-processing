@@ -94,6 +94,17 @@ dpp::chain_module::process_status falaise_skeleton_module_ttd::process (datatool
 	  if (pattern_id == snemo::datamodel::line_trajectory_pattern::pattern_id())
 	    {
 	      const auto & line_trajectory = dynamic_cast<const snemo::datamodel::line_trajectory_pattern &> (tracker_pattern);
+       
+        geomtools::vector_3d direction =   line_trajectory.get_first_direction();
+  //      geomtools::i_shape_1d shape = &line_trajectory.get_shape();
+
+    //    geomtools::line_3d segment = line_trajectory.get_segment();
+     
+      //  std::cout<<direction<<std::endl;
+       // std::cout<<segment<<std::endl;
+
+
+
 	      std::cout << " - line trajectory" << std::endl;
 	    }
 

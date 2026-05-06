@@ -63,6 +63,21 @@ void falaise_skeleton_module_ptd::initialize (const datatools::properties & modu
 
 dpp::chain_module::process_status falaise_skeleton_module_ptd::process (datatools::things & event)
 {
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
   // Skip processing if PTD bank is not present
   if (!event.has("PTD"))
     {
@@ -97,8 +112,28 @@ dpp::chain_module::process_status falaise_skeleton_module_ptd::process (datatool
 
 	  const std::vector<datatools::handle<snemo::datamodel::vertex>> & particle_vertices = particle->get_vertices();
 	  std::cout << "and " << particle_vertices.size() << " vertice(s)" << std::endl;
-	}
+	
+  
+  
+  const auto& calorimeter_hits = particle->get_associated_calorimeter_hits();
+
+    double energy = calorimeter_hits[0]->get_energy() / CLHEP::keV; 
+    double time = calorimeter_hits[0]->get_time() / CLHEP::ns; 
+    std::cout<<std::endl;
+    bool unique =true;
+  
+    std::cout<<"Energy: "<<energy<<std::endl;
+  
+  
+  
+  
+  
+  
+  }
     }
+
+
+ 
 
   return dpp::base_module::PROCESS_SUCCESS;
 }
